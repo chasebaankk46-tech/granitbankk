@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion — NetBank | Granito Bank</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-top">
+    <a class="logo" href="index.html">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span class="logo-word">granito<i>bank</i></span>
+    </a>
+    <a class="back-link" href="index.html">← Retour au site</a>
+  </div>
+
+  <main class="auth-main">
+    <div class="auth-card grain" id="authCard">
+
+      <div class="steps">
+        <div class="step on" id="s1">1 · Identifiant</div>
+        <div class="step" id="s2">2 · Code secret</div>
+      </div>
+
+      <div id="pane1">
+        <h1>Connexion à NetBank</h1>
+        <p class="sub">Saisissez vos identifiants, puis votre mot de passe sur le clavier sécurisé.</p>
+
+        <label for="ident">Identifiant client</label>
+        <div class="field">
+          <input id="ident" type="text" inputmode="numeric" placeholder="Ex. 5496453987535" autocomplete="username">
+        </div>
+
+        <label>Mot de passe</label>
+        <div class="field">
+          <span class="lock-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" rx="2"/>
+              <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+            </svg>
+          </span>
+          <div class="dots empty" id="pwdDots">Clavier sécurisé</div>
+          <button type="button" class="clear" id="clearPwd" aria-label="Effacer le mot de passe">✕</button>
+        </div>
+
+        <div class="keypad" id="kp1"></div>
+
+        <div class="msg" id="msg1" role="alert"></div>
+
+        <div class="auth-row">
+          <label class="check"><input type="checkbox" checked> Mémoriser l'identifiant</label>
+          <a class="link" href="#">Mot de passe oublié ?</a>
+        </div>
+      </div>
+
+      <div id="pane2" hidden>
+        <h1>Code secret</h1>
+        <p class="sub">Saisissez votre code à 5 chiffres. La validation est automatique.</p>
+
+        <div class="code-boxes" id="boxes"></div>
+        <div class="keypad" id="kp2"></div>
+
+        <div class="msg" id="msg2" role="alert"></div>
+
+        <div class="auth-row">
+          <a class="link" href="#" id="backStep">← Modifier l'identifiant</a>
+          <a class="link" href="#">Besoin d'aide ?</a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="auth-foot">Connexion chiffrée · Ne communiquez jamais votre code secret par téléphone.<br><b>Granito Bank Nyrt.</b> — Váci út 17, Budapest</p>
+   </main>
+
+  <script src="connexion.js" defer></script>
+</body>
+</html>
